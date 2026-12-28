@@ -1,0 +1,6 @@
+{
+  "name": "Winter Forest",
+  "description": "An ultra-detailed real-time 3D winter forest bathed in late afternoon golden sunlight through frosty mist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
